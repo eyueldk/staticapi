@@ -1,0 +1,50 @@
+{
+  "name": "@staticapi/cli",
+  "version": "0.1.1",
+  "description": "CLI tool for generating static API files from TypeScript route definitions",
+  "type": "module",
+  "main": "./dist/cli.js",
+  "publishConfig": {
+    "access": "public"
+  },
+  "bin": {
+    "staticapi": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "bun build.config.ts",
+    "prepublishOnly": "bun run build"
+  },
+  "keywords": [
+    "static-api",
+    "api-generator",
+    "typescript",
+    "openapi",
+    "cli"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@staticapi/core": "workspace:*",
+    "chokidar": "^5.0.0",
+    "cmd-ts": "^0.14.3",
+    "consola": "^3.4.2",
+    "ts-node": "^10.9.2"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}
