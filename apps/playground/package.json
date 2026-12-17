@@ -14,7 +14,7 @@
     "@staticapi/core": "workspace:*"
   },
   "devDependencies": {
-    "@hey-api/openapi-ts": "0.89.0",
+    "@hey-api/openapi-ts": "0.97.3",
     "@types/bun": "latest",
     "static-server": "^2.2.1"
   },
